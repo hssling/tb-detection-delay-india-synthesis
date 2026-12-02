@@ -6,8 +6,9 @@ license: MIT
 authors:
   - family-names: Siddalingaiah
     given-names: H. S.
-    orcid: "https://orcid.org/0000-0003-0124-3433"
+    orcid: "https://orcid.org/0000-0002-4771-8285"
     affiliation: "Department of Community Medicine, Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India"
+doi: "10.5281/zenodo.24753533"
 repository-code: "https://github.com/hssling/tb-detection-delay-india-synthesis"
 preferred-citation:
   type: article

@@ -1,5 +1,7 @@
 # Tuberculosis detection delays in India: Bayesian, PCA and DAG synthesis
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24753533.svg)](https://doi.org/10.5281/zenodo.24753533)
+
 Code and data for:
 
 > Siddalingaiah HS. Mapping the Pathways and Determinants of Tuberculosis Detection Delays in India: An Integrated Bayesian, Principal-Component and DAG-Informed Synthesis. *Indian Journal of Family Medicine*. 2026. doi:[10.25259/IJFM_34_2026](https://doi.org/10.25259/IJFM_34_2026)
@@ -53,7 +55,7 @@ With the package versions in `requirements.txt`, a fresh run reproduces the thre
 
 ## Citation
 
-Please cite the article above. To cite this code and data specifically, use the Zenodo record linked from this repository (see `CITATION.cff`).
+Please cite the article above. To cite this code and data specifically: Siddalingaiah HS. Tuberculosis detection delays in India: Bayesian, PCA and DAG synthesis (code and data), version 1.0.0. Zenodo; 2026. doi:[10.5281/zenodo.24753533](https://doi.org/10.5281/zenodo.24753533)
 
 ## Licence
 
