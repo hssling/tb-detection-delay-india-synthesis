@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article."
+title: "Tuberculosis detection delays in India: Bayesian, PCA and DAG synthesis (code and data)"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Siddalingaiah
+    given-names: H. S.
+    orcid: "https://orcid.org/0000-0003-0124-3433"
+    affiliation: "Department of Community Medicine, Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India"
+repository-code: "https://github.com/hssling/tb-detection-delay-india-synthesis"
+preferred-citation:
+  type: article
+  title: "Mapping the Pathways and Determinants of Tuberculosis Detection Delays in India: An Integrated Bayesian, Principal-Component and DAG-Informed Synthesis"
+  authors:
+    - family-names: Siddalingaiah
+      given-names: H. S.
+  journal: "Indian Journal of Family Medicine"
+  year: 2026
+  doi: "10.25259/IJFM_34_2026"

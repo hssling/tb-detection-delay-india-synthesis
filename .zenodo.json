@@ -1,0 +1,10 @@
+{
+  "title": "Tuberculosis detection delays in India: Bayesian, PCA and DAG synthesis (code and data)",
+  "upload_type": "software",
+  "description": "Code, extraction dataset (13 Indian primary studies, 23 study-by-interval observations), saved analysis outputs and figures for: Siddalingaiah HS. Mapping the Pathways and Determinants of Tuberculosis Detection Delays in India: An Integrated Bayesian, Principal-Component and DAG-Informed Synthesis. Indian Journal of Family Medicine, 2026. A fresh run reproduces the published outputs exactly.",
+  "creators": [{"name": "Siddalingaiah, H. S.", "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India", "orcid": "0000-0003-0124-3433"}],
+  "license": "MIT",
+  "keywords": ["tuberculosis", "diagnostic delay", "Bayesian meta-analysis", "principal component analysis", "directed acyclic graph", "India"],
+  "related_identifiers": [{"identifier": "10.25259/IJFM_34_2026", "relation": "isSupplementTo", "scheme": "doi"}],
+  "version": "1.0.0"
+}

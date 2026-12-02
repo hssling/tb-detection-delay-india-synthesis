@@ -1,0 +1,24 @@
+study_id,first_author,year,state,n,setting,design,delay_type,central_value,central_metric,dispersion_value,dispersion_type,provenance
+IJCMPH2020,Prabhunatti S,2020,Karnataka,66,Tertiary (smear+ pulmonary),Cross-sectional,patient,13.13,mean,,,full_text
+IJPH2022_BAL,Balasubramanian A,2022,Tamil Nadu,313,Public TB unit,Cross-sectional,patient,25.0,median,,,full_text
+DRTB2023_SHAH,Sheth M,2023,Gujarat,93,DR-TB pathway (Vadodara),Cross-sectional,patient,12.0,median,22.5,IQR,abstract
+PMID38948543,Ahmad Z,2024,Uttar Pradesh,2053,Tertiary care,Cross-sectional,patient,31.77,mean,,,full_text
+TM2025,Sinha S,2025,Odisha,433,EPTB tertiary,Prospective cohort,patient,29.4,median,,,full_text
+PLOSONE2026,Veerabhadra Swamy GS,2026,Karnataka,204,Tertiary chest hospital,Cross-sectional,patient,30.0,median,25.0,IQR,full_text
+IJCMPH2020,Prabhunatti S,2020,Karnataka,66,Tertiary (smear+ pulmonary),Cross-sectional,diagnostic,25.3,mean,,,full_text
+IJPH2022_BAL,Balasubramanian A,2022,Tamil Nadu,313,Public TB unit,Cross-sectional,diagnostic,22.0,median,,,full_text
+PMID38948543,Ahmad Z,2024,Uttar Pradesh,2053,Tertiary care,Cross-sectional,diagnostic,5.82,mean,,,full_text
+TM2025,Sinha S,2025,Odisha,433,EPTB tertiary,Prospective cohort,diagnostic,28.0,median,,,full_text
+PLOSONE2026,Veerabhadra Swamy GS,2026,Karnataka,204,Tertiary chest hospital,Cross-sectional,diagnostic,12.0,median,16.0,IQR,full_text
+IJPH2022_BAL,Balasubramanian A,2022,Tamil Nadu,313,Public TB unit,Cross-sectional,treatment,1.0,median,,,full_text
+DEL2023_KUM,Kumawat A,2023,Delhi,280,Public TB unit (smear+ PTB),Prospective cohort,treatment,15.0,median,,,abstract
+IJTB2022_CHA,Chadha VK,2022,Karnataka,228,Urban TB unit (Bengaluru),Cross-sectional,total,44.0,median,,,abstract
+IJTB2022_CHA,Chadha VK,2022,Karnataka,228,Urban TB unit (Bengaluru),Cross-sectional,total,68.0,mean,,,abstract
+PMID37459028,Giridharan P,2023,Tamil Nadu,68,Tertiary paediatric (CNS-TB),Retrospective cohort,total,44.0,mean,64.1,SD,abstract
+PMID38948543,Ahmad Z,2024,Uttar Pradesh,2053,Tertiary care,Cross-sectional,total,36.33,mean,,,full_text
+PMID39775521,Hassan S,2024,Madhya Pradesh,180,Rural Ujjain EPTB cohort,Cross-sectional,total,35.0,median,,,abstract
+PMID37198982,Supehia S,2024,Uttarakhand,216,Public hospital,Cross-sectional,total,81.0,median,,,abstract
+PMID41045529,Malik TZ,2025,Delhi,439,Public TB unit,Cross-sectional,total,49.5,mean,,,abstract
+TM2025,Sinha S,2025,Odisha,433,EPTB tertiary,Prospective cohort,total,70.7,median,,,full_text
+PHA2026,Shewade HD,2026,Multi-state,1080,National programme,Cohort (ACF vs PCF),total,46.0,median,,,full_text
+PLOSONE2026,Veerabhadra Swamy GS,2026,Karnataka,204,Tertiary chest hospital,Cross-sectional,total,43.0,median,32.0,IQR,full_text
